@@ -1,0 +1,204 @@
+.ljusrum-header {
+  width: 100%;
+  max-width: 600px;
+  padding-inline: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+
+.ljusrum-header--without-brand {
+  max-width: 600px;
+  gap: 0;
+  padding-inline: 0;
+}
+
+.ljusrum-topbar {
+  position: relative;
+  width: 100%;
+  height: 56px;
+  display: block;
+  align-items: center;
+  padding: 16px;
+}
+
+.ljusrum-icon-button {
+  position: absolute;
+  top: 16px;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.ljusrum-menu-button {
+  left: 16px;
+}
+
+.ljusrum-user-button {
+  right: 16px;
+}
+
+.ljusrum-icon-button img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  opacity: 1;
+  filter: contrast(1.08) saturate(0.82)
+    drop-shadow(0 0 1px rgba(255, 255, 255, 0.28))
+    drop-shadow(0 2px 4px rgba(0, 0, 0, 0.16));
+}
+
+.ljusrum-brand {
+  width: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+  line-height: 1;
+  text-shadow:
+    0 1px 2px rgba(255, 255, 255, 0.14),
+    0 2px 5px rgba(0, 0, 0, 0.24);
+}
+
+.ljusrum-brand-mark {
+  width: 45px;
+  height: 45px;
+  position: relative;
+  overflow: visible;
+  opacity: 1;
+  filter:
+    contrast(1.05)
+    drop-shadow(0 1px 2px rgba(255, 255, 255, 0.16))
+    drop-shadow(0 3px 5px rgba(0, 0, 0, 0.18));
+}
+
+.ljusrum-brand-mark img {
+  position: absolute;
+  display: block;
+  max-width: none;
+}
+
+.ljusrum-logo-upper {
+  width: 13.9375px;
+  height: 15.625px;
+  left: 21.25%;
+  top: 17.5%;
+}
+
+.ljusrum-logo-lower {
+  width: 13.9375px;
+  height: 15.625px;
+  right: 21.25%;
+  bottom: 17.5%;
+}
+
+.ljusrum-logo-spark {
+  width: 6px;
+  height: 6px;
+  right: 22.5%;
+  top: 26.25%;
+}
+
+@media (min-width: 1100px) {
+  .ljusrum-header {
+    height: 119px;
+    max-width: 1068px;
+    position: relative;
+    padding-inline: 0;
+    gap: 0;
+  }
+
+  .ljusrum-topbar {
+    height: 119px;
+  }
+
+  .ljusrum-icon-button {
+    top: 43.5px;
+    width: 32px;
+    height: 32px;
+  }
+
+  .ljusrum-icon-button img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .ljusrum-menu-button {
+    left: 16px;
+  }
+
+  .ljusrum-user-button {
+    right: 16px;
+  }
+
+  .ljusrum-brand-mark {
+    width: 55px;
+    height: 55px;
+  }
+
+  .ljusrum-logo-upper {
+    width: 17.0625px;
+    height: 19.125px;
+    left: 21.25%;
+    top: 17.5%;
+  }
+
+  .ljusrum-logo-lower {
+    width: 17.0625px;
+    height: 19.125px;
+    right: 21.25%;
+    bottom: 17.5%;
+  }
+
+  .ljusrum-logo-spark {
+    width: 6.1875px;
+    height: 6.1875px;
+    right: 22.5%;
+    top: 26.25%;
+  }
+
+  .ljusrum-brand {
+    position: absolute;
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 20px;
+    line-height: 24px;
+    gap: 8px;
+  }
+
+  .ljusrum-header--without-brand {
+    max-width: 1100px;
+    height: 64px;
+  }
+
+  .ljusrum-header--without-brand .ljusrum-topbar {
+    height: 64px;
+  }
+
+  .ljusrum-header--without-brand .ljusrum-icon-button {
+    top: 16px;
+  }
+
+  .ljusrum-icon-button img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .ljusrum-menu-button img {
+    content: url('/assets/ljusrum/menu-desktop.svg');
+  }
+
+  .ljusrum-user-button img {
+    content: url('/assets/ljusrum/user-desktop.svg');
+  }
+}

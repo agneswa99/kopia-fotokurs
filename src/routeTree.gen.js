@@ -11,6 +11,12 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AdminRouteImport } from './routes/admin'
+import { Route as BekraftelseRouteImport } from './routes/bekraftelse'
+import { Route as BokningRouteImport } from './routes/bokning'
+import { Route as GranskaRouteImport } from './routes/granska'
+import { Route as UppgifterRouteImport } from './routes/uppgifter'
+import { Route as WorkshopRouteImport } from './routes/workshop'
+import { Route as AdminBokningarBookingIdRouteImport } from './routes/admin.bokningar.$bookingId'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -22,9 +28,50 @@ const AdminRoute = AdminRouteImport.update({
   path: '/admin',
   getParentRoute: () => rootRouteImport,
 })
+const BekraftelseRoute = BekraftelseRouteImport.update({
+  id: '/bekraftelse',
+  path: '/bekraftelse',
+  getParentRoute: () => rootRouteImport,
+})
+const BokningRoute = BokningRouteImport.update({
+  id: '/bokning',
+  path: '/bokning',
+  getParentRoute: () => rootRouteImport,
+})
+const GranskaRoute = GranskaRouteImport.update({
+  id: '/granska',
+  path: '/granska',
+  getParentRoute: () => rootRouteImport,
+})
+const UppgifterRoute = UppgifterRouteImport.update({
+  id: '/uppgifter',
+  path: '/uppgifter',
+  getParentRoute: () => rootRouteImport,
+})
+const WorkshopRoute = WorkshopRouteImport.update({
+  id: '/workshop',
+  path: '/workshop',
+  getParentRoute: () => rootRouteImport,
+})
+const AdminBokningarBookingIdRoute = AdminBokningarBookingIdRouteImport.update({
+  id: '/bokningar/$bookingId',
+  path: '/bokningar/$bookingId',
+  getParentRoute: () => AdminRoute,
+})
+
+const AdminRouteChildren = {
+  AdminBokningarBookingIdRoute: AdminBokningarBookingIdRoute,
+}
+
+const AdminRouteWithChildren = AdminRoute._addFileChildren(AdminRouteChildren)
 
 const rootRouteChildren = {
   IndexRoute: IndexRoute,
-  AdminRoute: AdminRoute,
+  AdminRoute: AdminRouteWithChildren,
+  BekraftelseRoute: BekraftelseRoute,
+  BokningRoute: BokningRoute,
+  GranskaRoute: GranskaRoute,
+  UppgifterRoute: UppgifterRoute,
+  WorkshopRoute: WorkshopRoute,
 }
 export const routeTree = rootRouteImport._addFileChildren(rootRouteChildren)

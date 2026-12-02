@@ -1,4 +1,4 @@
-import { createRootRoute, HeadContent, Link, Outlet } from '@tanstack/react-router'
+import { createRootRoute, HeadContent, Outlet, useRouterState } from '@tanstack/react-router'
 
 export const Route = createRootRoute({
   component: Layout,
@@ -7,14 +7,21 @@ export const Route = createRootRoute({
 })
 
 function Layout() {
+  const pathname = useRouterState({ select: (state) => state.location.pathname })
+  const isLandingPage = pathname === '/' || pathname === '/workshop'
+  const MainContent = isLandingPage ? 'main' : 'div'
+  const contentClassName = isLandingPage
+    ? 'participant-main'
+    : pathname === '/admin'
+      ? 'admin-route-main'
+      : 'route-shell'
+
   return (
     <div className="site">
       <HeadContent />
-      <nav aria-label="Huvudmeny">
-        <Link to="/" activeOptions={{ exact: true }}>Hem</Link>
-        <Link to="/admin">Admin</Link>
-      </nav>
-      <main><Outlet /></main>
+      <MainContent className={contentClassName}>
+        <Outlet />
+      </MainContent>
     </div>
   )
 }

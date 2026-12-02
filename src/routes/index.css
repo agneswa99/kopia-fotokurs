@@ -1,0 +1,222 @@
+.ljusrum-home {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 32px 0 0;
+  overflow: hidden;
+  background: linear-gradient(180deg, #2c2c2c 24%, #878787 100%);
+  color: #ffffff;
+}
+
+.ljusrum-main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+
+.ljusrum-hero {
+  position: relative;
+  width: 100%;
+  height: 426px;
+  overflow: hidden;
+  background: #0b0c0c;
+}
+
+.ljusrum-hero img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 144.04%;
+  display: block;
+  object-fit: cover;
+  object-position: 50% 0%;
+}
+
+.ljusrum-hero picture,
+.ljusrum-hero picture img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.ljusrum-info-card {
+  width: 100%;
+  min-height: 712.128px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 64px 24px;
+  border-radius: 40px;
+  background: rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.12);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.ljusrum-welcome,
+.ljusrum-workshop {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ljusrum-welcome h1,
+.ljusrum-workshop h2,
+.ljusrum-welcome p,
+.ljusrum-workshop p,
+.ljusrum-social p {
+  margin: 0;
+}
+
+.ljusrum-welcome h1 {
+  font-size: 32px;
+  line-height: 1.05;
+  font-weight: 700;
+}
+
+.ljusrum-welcome p,
+.ljusrum-workshop p {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+}
+
+.ljusrum-workshop h2 {
+  font-size: 24px;
+  line-height: 1.1;
+  font-weight: 600;
+}
+
+.ljusrum-divider {
+  width: 100%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.38);
+  transform: rotate(-0.33deg);
+  transform-origin: center;
+}
+
+.ljusrum-book-button {
+  min-height: 56px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  border-radius: 40px;
+  background: var(--ljusrum-button);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  line-height: 1;
+  font-weight: 600;
+  text-align: center;
+}
+
+.ljusrum-book-button:hover {
+  background: rgba(173, 153, 136, 0.66);
+}
+
+.ljusrum-social {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ljusrum-social > p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+  line-height: 1.2;
+}
+
+.ljusrum-social-icons {
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 16px;
+}
+
+.ljusrum-social-icons span,
+.ljusrum-social-icons img {
+  width: 32px;
+  height: 32px;
+  display: block;
+  object-fit: contain;
+}
+
+@media (min-width: 768px) and (max-width: 1099px) {
+  .ljusrum-home {
+    padding-top: 32px;
+  }
+
+  .ljusrum-main {
+    gap: 32px;
+  }
+
+  .ljusrum-hero {
+    width: 544px;
+    height: auto;
+    max-width: calc(100% - 48px);
+    aspect-ratio: 948 / 1447;
+    background: transparent;
+  }
+
+  .ljusrum-hero img {
+    height: 100%;
+    object-fit: contain;
+    object-position: 50% 50%;
+  }
+
+  .ljusrum-info-card {
+    width: min(600px, calc(100% - 48px));
+    min-height: 631.251px;
+    padding: 64px 32px;
+    border-radius: 40px;
+  }
+}
+
+@media (min-width: 1100px) {
+  .ljusrum-home {
+    gap: 48px;
+    padding: 32px 24px 64px;
+  }
+
+  .ljusrum-main {
+    width: min(1068px, 100%);
+    max-width: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 48px;
+  }
+
+  .ljusrum-hero {
+    width: clamp(340px, 29.167vw, 420px);
+    height: 640px;
+    flex: 0 0 clamp(340px, 29.167vw, 420px);
+    border-radius: 16px;
+  }
+
+  .ljusrum-hero img {
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .ljusrum-info-card {
+    width: clamp(500px, 41.667vw, 600px);
+    min-height: 631.251px;
+    flex: 0 0 clamp(500px, 41.667vw, 600px);
+    justify-content: flex-start;
+    border-radius: 40px;
+    padding: 64px 32px;
+  }
+}
